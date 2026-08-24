@@ -1,5 +1,7 @@
 # backend-universidad
 
+Ivo Giuliano Cappetto
+
 Servidor HTTP con Node.js + TypeScript. Extiende el servidor del punto 7 (endpoint `/salud`)
 agregando `GET /estudiantes/:id`, desarrollado con técnica XP (test primero, código después).
 
